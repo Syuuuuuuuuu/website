@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 197" fill="#f5faff" fill-rule="evenodd">
+  <title>Apex Cosmos</title>
+  <defs>
+    <path id="o" d="M32 0h42q32 0 32 30v28q0 30-32 30H32Q0 88 0 58V30Q0 0 32 0Zm4 19q-13 0-13 13v24q0 13 13 13h34q13 0 13-13V32q0-13-13-13Z"/>
+    <path id="s" d="M97 0 86 19H31q-8 0-8 8t8 8h41q27 0 27 25 0 28-30 28H0l11-19h56q9 0 9-8t-9-8H26Q0 53 0 28 0 0 30 0Z"/>
+  </defs>
+  <path d="M0 88 51 0h26l51 88h-27L64 22 27 88ZM48 88l12-20h8l12 20Z"/>
+  <path d="M134 0h69q32 0 32 30t-32 31h-46v27h-23V42h65q12 0 12-12t-12-11h-65Z"/>
+  <path d="M247 0h92l-11 19h-81Zm0 35h82l-10 18h-49v16h69l-11 19h-81Z"/>
+  <path d="m343 0 30 0 25 28 25-28h29l-40 43 42 45h-30l-27-30-26 30h-30l42-45Z"/>
+  <g transform="translate(2 109)">
+    <path d="M103 0 92 19H36q-13 0-13 13v24q0 13 13 13h67L92 88H32Q0 88 0 58V30Q0 0 32 0Z"/>
+    <use href="#o" x="110"/>
+    <use href="#s" x="228"/>
+    <path d="M341 88V0h30l31 54L433 0h29v88h-22V30l-32 55h-13l-32-55v58Z"/>
+    <use href="#o" x="476"/>
+    <use href="#s" x="594"/>
+  </g>
+</svg>

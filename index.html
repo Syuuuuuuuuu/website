@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>宸宇顶点 Apex Cosmos | 创客团队</title>
+  <meta name="description" content="宸宇顶点 Apex Cosmos 是一支探索人工智能与智能硬件的创客团队。看看我们的发明构想，在创客工作台推演你的第一个原型。">
+  <meta name="theme-color" content="#030710">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="universe.js"></script>
+  <script defer src="film.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about">跳过动画，了解团队</a>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a href="#home" class="brand" aria-label="宸宇顶点首页"><img src="assets/logo.png" width="54" height="34" alt="">宸宇顶点</a>
+      <nav id="links" aria-label="主导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#about">关于我们</a>
+        <a href="#ideas">创客构想</a>
+        <a href="#together">参与共创</a>
+      </nav>
+      <a class="launch" href="APEX_COSMOS_V18.5_全球情报与首页扩容版.html" target="_blank" rel="noopener">进入工作台<svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <button class="toggle" aria-label="打开导航" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-label="宸宇顶点创客团队">
+      <div class="sky" aria-hidden="true">
+        <div class="anchor"></div>
+        <canvas></canvas>
+      </div>
+      <div class="wrap cover">
+        <div class="intro">
+          <img class="identity" src="assets/apex-cosmos.svg" width="696" height="197" alt="APEX COSMOS">
+          <h1>让想法先活一遍</h1>
+          <p>我们是宸宇顶点，一群用代码和硬件把想法做成原型的创客。</p>
+          <div class="actions">
+            <a class="primary" href="#about">探索团队<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button id="play-film" hidden><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.8"/><path d="M13 10.4 22 16l-9 5.6Z" fill="currentColor" stroke="none"/></svg>观看概念片</button>
+          </div>
+        </div>
+        <div class="deck">
+          <a href="#about" class="scroll"><svg viewBox="0 0 22 32" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="29" rx="9.5"/><path d="M11 8v5"/></svg>向下滚动</a>
+          <div class="controls" role="group" aria-label="粒子场景" hidden>
+            <button class="motion" aria-label="暂停动画"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+            <span class="scene-count" aria-live="polite"><b>01</b><i></i>03</span>
+            <button class="round prev" aria-label="上一个粒子场景"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+            <button class="round next" aria-label="下一个粒子场景"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="story">
+      <img src="assets/workshop.webp" alt="摆着电路板、示波器和代码屏幕的创客工作台示意" width="1280" height="853" loading="lazy">
+      <div class="wrap">
+        <h2>我们从一只纸杯<br>开始聊机器人。</h2>
+        <p>宸宇顶点是一支创客团队。我们把机器视觉、机械设计和软件开发放在同一张工作台上。</p>
+        <p>比如，怎么让机械臂学会轻拿轻放？拿一只纸杯，写一段控制程序。杯子滑落了，还是压出折痕了？下一次该怎么调，答案就在手边。</p>
+        <a class="forward" href="#ideas">看看我们想做什么<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section id="ideas" class="wrap projects">
+      <h2>创客构想</h2>
+      <div class="ideas-layout">
+        <div class="gallery">
+          <img src="assets/arm.jpeg" alt="桌面机械臂与夹爪的概念示意" loading="lazy">
+          <img src="assets/ai.jpeg" alt="人工智能计算设备示意" loading="lazy" hidden>
+          <img src="assets/robot.webp" alt="机械臂关节与传动结构示意" loading="lazy" hidden>
+        </div>
+        <div class="proposals">
+          <details name="idea" open>
+            <summary>桌面机器人工位</summary>
+            <p>同一台机械臂，能否上午分拣零件，下午组装电路板？我们想把夹爪做成可替换的模块，换工具时只校准一次。</p>
+            <p>第一步，重复拆装夹爪，测量它每次回到同一位置的偏差。</p>
+          </details>
+          <details name="idea">
+            <summary>随身视觉助手</summary>
+            <p>为低视力使用者构想一枚带摄像头的轻巧设备。按下按钮，它就通过耳机读出眼前的站牌或门牌。</p>
+            <p>第一步，用不同光线下的站牌照片测试识别，记录读错和无法确认的次数。</p>
+          </details>
+          <details name="idea">
+            <summary>模块化机器人实验箱</summary>
+            <p>能不能让同一套零件陪学生从循迹小车做到抓取机器人？传感器、控制板和结构件都可以拆下来再用。</p>
+            <p>第一步，用同一个底盘组装两种小车，记录改装时还缺哪些零件。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="together" class="participate">
+      <div class="wrap">
+        <h2>你的想法，<br>第一步怎么做？</h2>
+        <p>带着一个具体的问题进入创客工作台。试着拆解方案、估算成本，列出需要的材料和伙伴。</p>
+        <a class="primary" href="APEX_COSMOS_V18.5_全球情报与首页扩容版.html" target="_blank" rel="noopener">进入工作台<svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        <small>工作台为本地体验版，内容保存在当前浏览器中。</small>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#home"><img src="assets/logo.png" width="54" height="34" alt="">宸宇顶点</a>
+    <span>© Apex Cosmos</span>
+    <a class="back" href="#home">回到顶部<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog id="film" aria-label="宸宇顶点概念片"></dialog>
+</body>
+</html>
